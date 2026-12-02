@@ -1,4 +1,4 @@
-//encapsulation - wrapping data(properties) and method together in one unit(class)
+//encapsulation - wrapping data(properties)and method together in one unit(class)
 //ex - 
 class Bankaccount{
     #balance =1000;
