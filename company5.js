@@ -5,7 +5,7 @@ let result = arr.reduce((acc,value)=>{
     acc[value] = (acc[value] || 0)+1
     return acc
  },{})
-// console.log(result)
+ console.log(result)
 //solve through own logic
 let fre ={}
 for(let i of arr){
