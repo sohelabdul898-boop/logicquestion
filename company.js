@@ -35,5 +35,6 @@ function mergedarrys(arr1, arr2) {
 }
 console.log(mergedarrys([1, 2, 3],
     [4, 5, 6]));
+    // output -[ 1, 2, 3, 4, 5, 6 ]
 
 
