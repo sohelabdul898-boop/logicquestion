@@ -1,4 +1,4 @@
-//Abstraction - means hiding internal implimentation and show the essantial functionality
+//Abstraction -  means hiding internal implimentation and show the essantial functionality
 //ex -
 class car{
     start (){
@@ -10,4 +10,4 @@ class car{
     }
 }
 const Car = new car()
-Car.start()
+Car.start()                            

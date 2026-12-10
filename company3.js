@@ -20,3 +20,4 @@ function NonRepetingchar(str){
 
 }
 console.log(NonRepetingchar("aabbbcde"))
+//output - c

@@ -17,3 +17,4 @@ for(let i of arr ){
     }
 }
 console.log(result);
+// output - [ 1, 2 ]

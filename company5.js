@@ -17,6 +17,8 @@ for (let i of arr) {
     }
 }
 console.log(fre)
+//output - { a: 3, b: 2, c: 1 }
+
 
 
 // second largest element
@@ -36,4 +38,8 @@ function secondLargestElement(arr) {
     return secondlargest;
 
 }
-console.log(secondLargestElement([10, 45, 2, 78, 34]))
+console.log(secondLargestElement(
+    [10, 45, 2, 78, 34]
+)
+)
+//output - 45
