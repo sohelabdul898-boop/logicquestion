@@ -9,3 +9,5 @@ for (let key in obj) {
     res.push([key, obj[key]])
 }
 console.log(res)
+
+// output -[ [ 'a', 1 ], [ 'b', 2 ] ]
