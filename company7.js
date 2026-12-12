@@ -11,3 +11,8 @@ for (let key in obj) {
 console.log(res)
 
 // output -[ [ 'a', 1 ], [ 'b', 2 ] ]
+
+let arr =[1,2,3,4,5]
+let k =2
+let result1  = arr.slice(k).concat(arr.slice(0,k))
+console.log(result1)
