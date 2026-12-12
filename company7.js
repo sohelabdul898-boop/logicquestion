@@ -16,3 +16,4 @@ let arr =[1,2,3,4,5]
 let k =2
 let result1  = arr.slice(k).concat(arr.slice(0,k))
 console.log(result1)
+//output - [ 3, 4, 5, 1, 2 ]
