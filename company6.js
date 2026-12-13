@@ -9,3 +9,4 @@ for(let i =0;i<arr.length;i++){
     }
     map[arr[i]] =i
 }
+//output  - index: [ 1, 2 ]
