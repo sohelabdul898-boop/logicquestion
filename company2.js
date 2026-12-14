@@ -6,7 +6,7 @@
  let combine = [...arr2, ...find]
  console.log(combine)  
 
-// secon approch is two pointer aproch
+// second approch is two pointer aproch
 function movezero(arr){
 let index= 0
 for(let i =0;i<arr.length;i++){

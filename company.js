@@ -27,7 +27,7 @@ function mergedarrys(arr1, arr2) {
         result[index] = arr1[i]
         index++
     }
-    for (let j= 0; j < arr2.length; j++) {
+    for (let j = 0; j < arr2.length; j++) {
         result[index] = arr2[j]
         index++
     }
@@ -35,6 +35,6 @@ function mergedarrys(arr1, arr2) {
 }
 console.log(mergedarrys([1, 2, 3],
     [4, 5, 6]));
-    // output -[ 1, 2, 3, 4, 5, 6 ]
+// output -[ 1, 2, 3, 4, 5, 6 ]
 
 
