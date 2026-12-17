@@ -18,3 +18,22 @@ const results = customfilter(arrays,
 )
 console.log(results)
 //output -[ 20, 30, 40, 50 ]
+
+
+function CustomMap(arr, callback) {
+    let result = []
+    let index = 0
+
+    for (let i = 0; i < arr.length; i++) {
+        result[index] = callback(arr[i], i, arr)
+        index++
+    }
+    return result
+}
+const number = [2, 3, 4, 5, 6]
+const output = CustomMap(number,
+    function (num) {
+        return num * 2
+    }
+)
+console.log(output)
