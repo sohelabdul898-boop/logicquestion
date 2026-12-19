@@ -18,3 +18,26 @@ console.log(commonelement(
 )
 )
 //output - [ 3, 4, 5 ]
+
+
+function deepclone(obj){
+if ( typeof obj !=="object" || obj === null) {
+    return obj
+}
+let clone={}
+for(let key in obj){
+clone[key] = deepclone(obj[key])
+}
+return clone
+}
+const user ={
+    id:1,
+name:"jhon",
+address:{
+    city:"delhi",
+    pin:110001
+}
+}
+const copiedUser = deepclone(user)
+console.log(copiedUser)
+//output -{ id: 1, name: 'jhon', address: { city: 'delhi', pin: 110001 } }
