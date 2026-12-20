@@ -1,5 +1,4 @@
 // these question was ask in infoedge
-
 //we solve the problem through built in method
 let arr = [1,2,3,1,2,4]
 let results = arr.filter((value,index,array)=>{
