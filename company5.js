@@ -44,6 +44,8 @@ console.log(secondLargestElement(
 )
 //output - 45
 
+
+//we use two pointer approch
 function StringPalindrome(string){
 let left =0;
 let right = string.length-1;
@@ -59,3 +61,25 @@ return true
  console.log(StringPalindrome("madam"))
 
  //output-true
+
+ function isValid(str){
+    let arr =[]
+let sybol ={
+   "]":"[",
+   ")":"(",
+   "}":"{"
+}
+for(let char of str){
+   if (char === "[" || char === "{" ||char === "(") {
+    arr.push(char)
+   }else{
+    const last = arr.pop()
+    if (last !== sybol[char]) {
+        return false
+    }
+   }
+}
+return arr.length === 0
+ }
+ console.log(isValid("{[()]}"))// true
+ console.log(isValid("{[(])}"))// false
