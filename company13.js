@@ -1,4 +1,4 @@
-// these question was ask in accenture
+// these question was ask in accenture easy level
 function palindrome(x) {
    if (x < 0) return false
    let num = x
@@ -24,17 +24,33 @@ function RomanInteger(s) {
       "D": 500,
       "M": 1000
    }
-   let total =0
-   for(let i =0;i<s.length;i++){
-let current = RomanMap[s[i]]
-let next = RomanMap[s[i+1]]
-if (next && current < next) {
-   total -=current
-}else{
-   total +=current
-}
+   let total = 0
+   for (let i = 0; i < s.length; i++) {
+      let current = RomanMap[s[i]]
+      let next = RomanMap[s[i + 1]]
+      if (next && current < next) {
+         total -= current
+      } else {
+         total += current
+      }
    }
-   return total
+   return total;
 }
 console.log(RomanInteger("III"))
 // output - 3
+
+function LongestCommonPrefix(strs) {
+   if (strs.length === "") return ""
+   let prefix = strs[0]
+   for (let i = 1; i < strs.length; i++) {
+      while (!strs[i].startsWith(prefix)) {
+         prefix = prefix.slice(0, -1)
+         if (prefix === "") {
+            return ""
+         }
+      }
+   }
+   return prefix
+}
+console.log(LongestCommonPrefix(["Flower", 'Flow', 'Flight']))
+//output - Fl
