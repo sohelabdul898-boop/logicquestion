@@ -54,3 +54,25 @@ function LongestCommonPrefix(strs) {
 }
 console.log(LongestCommonPrefix(["Flower", 'Flow', 'Flight']))
 //output - Fl
+
+function isValid(str){
+   let arr =[]
+   let sybol ={
+      ")":"(",
+      "]":"[",
+      "}":"{"
+   }
+   for(let char of str){
+      if (char === "(" || char === "[" || char === "{") {
+         arr.push(char)
+      }else{
+         let last = arr.pop()
+         if (last !== sybol[char]) {
+            return false
+         }
+      }
+   }
+   return arr.length === 0
+}
+console.log(isValid("{[()]}"))//true
+console.log(isValid("{[(])}"))//false
