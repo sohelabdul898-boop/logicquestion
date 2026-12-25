@@ -40,4 +40,18 @@ address:{
 }
 const copiedUser = deepclone(user)
 console.log(copiedUser)
-//output -{ id: 1, name: 'jhon', address: { city: 'delhi', pin: 110001 } }
+//output -{ id: 1, name: 'jhon', address: { city: 'delhi', pin: 110001 }  
+
+function bublesort(arr){
+for(let i =0;i< arr.length-1;i++){
+    for(let j=0;j<arr.length-1-i;j++){
+        if (arr[j] > arr[j+1]) {
+           let temp = arr[j]
+           arr[j] = arr[j+1] 
+           arr[j+1] =temp
+        }
+    }
+}
+return arr
+}
+console.log(bublesort([5,3,4,1,7,9]))
