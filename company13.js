@@ -13,7 +13,7 @@ function palindrome(x) {
 console.log(palindrome(121))
 // output - true
 
-// 
+
 function RomanInteger(s) {
    let RomanMap = {
       "I": 1,
@@ -39,6 +39,8 @@ function RomanInteger(s) {
 console.log(RomanInteger("III"))
 // output - 3
 
+
+
 function LongestCommonPrefix(strs) {
    if (strs.length === "") return ""
    let prefix = strs[0]
@@ -55,17 +57,19 @@ function LongestCommonPrefix(strs) {
 console.log(LongestCommonPrefix(["Flower", 'Flow', 'Flight']))
 //output - Fl
 
-function isValid(str){
-   let arr =[]
-   let sybol ={
-      ")":"(",
-      "]":"[",
-      "}":"{"
+
+
+function isValid(str) {
+   let arr = []
+   let sybol = {
+      ")": "(",
+      "]": "[",
+      "}": "{"
    }
-   for(let char of str){
+   for (let char of str) {
       if (char === "(" || char === "[" || char === "{") {
          arr.push(char)
-      }else{
+      } else {
          let last = arr.pop()
          if (last !== sybol[char]) {
             return false
@@ -77,18 +81,39 @@ function isValid(str){
 console.log(isValid("{[()]}"))//true
 console.log(isValid("{[(])}"))//false
 
-function RemoveDuplicate(nums){
-   if (nums.length ===0) return 0;
-   let k =1;
-   for(let i =1;i<nums.length;i++){
-      if (nums[i] !==nums[i-1]) {
-         nums[k] =nums[i]
+function RemoveDuplicate(nums) {
+   if (nums.length === 0) return 0;
+   let k = 1;
+   for (let i = 1; i < nums.length; i++) {
+      if (nums[i] !== nums[i - 1]) {
+         nums[k] = nums[i]
          k++
       }
    }
 
-    return k  
-   
+   return k
+
 }
-console.log(RemoveDuplicate([1,1,2]))
+console.log(RemoveDuplicate([1, 1, 2]))
 //output -2
+
+
+
+function BuySell(prices) {
+   if (prices.length === 0) return 0
+   let minPrice = Infinity
+   let maxPrice = 0
+   for (let i = 0; i < prices.length; i++) {
+      if (prices[i] < minPrice) {
+         minPrice = prices[i]
+      } else {
+         let profit = prices[i] - minPrice
+         if (profit > maxPrice) {
+            maxPrice = profit
+         }
+      }
+   }
+   return maxPrice
+}
+console.log(BuySell([7, 1, 5, 3, 6, 4]))
+// output - 5
