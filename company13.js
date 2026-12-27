@@ -117,3 +117,18 @@ function BuySell(prices) {
 }
 console.log(BuySell([7, 1, 5, 3, 6, 4]))
 // output - 5
+
+function validPalindrome(str){
+let clean = str.toLowerCase().replace(/[^a-z0-9]/g, '')
+let left =0;
+let right = clean.length-1
+while(left<right){
+   if (clean[left] !== clean[right]) {
+      return false
+   }
+   left++;
+   right--
+}
+return true
+}
+console.log(validPalindrome("A man, a plan, a canal: Panama"))

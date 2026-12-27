@@ -4,7 +4,7 @@
  let result = str.split("").find((char)=>{
    return str.indexOf(char) === str.lastIndexOf(char)
  })
-// console.log(result)
+ console.log(result)
 // these we use frequency map method
 function NonRepetingchar(str){
    let freq = {}

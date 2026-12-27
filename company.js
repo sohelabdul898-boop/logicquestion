@@ -20,10 +20,10 @@ console.log(result)
 
 
 //q2 merge two arr without using concat built in method
-function mergedarrys(arr1, arr2) {
-    let result = []
+ function mergedarrys(arr1, arr2) {
+     let result = []
     let index = 0
-    for (let i = 0; i < arr1.length; i++) {
+     for (let i = 0; i < arr1.length; i++) {
         result[index] = arr1[i]
         index++
     }
@@ -34,7 +34,10 @@ function mergedarrys(arr1, arr2) {
     return result;
 }
 console.log(mergedarrys([1, 2, 3],
-    [4, 5, 6]));
+   [4, 5, 6]));
 // output -[ 1, 2, 3, 4, 5, 6 ]
 
-
+ let arr1 = [1,2,3,4,5]
+ let arr2 = [6,7,8,9]
+ let group = arr1.concat(arr2)
+ console.log(group)
