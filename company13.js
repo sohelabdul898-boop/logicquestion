@@ -132,3 +132,19 @@ while(left<right){
 return true
 }
 console.log(validPalindrome("A man, a plan, a canal: Panama"))
+// output - true
+
+function ReverseString(arr){
+let left  =0;
+let right =arr.length-1;
+while(left<right){
+let temp = arr[left]
+arr[left] =arr[right]
+arr[right] =temp
+left++;
+right--
+}
+return arr
+}
+console.log(ReverseString(['h','e','l','l','o']))
+//output -[ 'o', 'l', 'l', 'e', 'h' ]
