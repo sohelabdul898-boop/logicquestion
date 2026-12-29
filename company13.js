@@ -118,33 +118,63 @@ function BuySell(prices) {
 console.log(BuySell([7, 1, 5, 3, 6, 4]))
 // output - 5
 
-function validPalindrome(str){
-let clean = str.toLowerCase().replace(/[^a-z0-9]/g, '')
-let left =0;
-let right = clean.length-1
-while(left<right){
-   if (clean[left] !== clean[right]) {
-      return false
+function validPalindrome(str) {
+   let clean = str.toLowerCase().replace(/[^a-z0-9]/g, '')
+   let left = 0;
+   let right = clean.length - 1
+   while (left < right) {
+      if (clean[left] !== clean[right]) {
+         return false
+      }
+      left++;
+      right--
    }
-   left++;
-   right--
-}
-return true
+   return true
 }
 console.log(validPalindrome("A man, a plan, a canal: Panama"))
 // output - true
 
-function ReverseString(arr){
-let left  =0;
-let right =arr.length-1;
-while(left<right){
-let temp = arr[left]
-arr[left] =arr[right]
-arr[right] =temp
-left++;
-right--
+function ReverseString(arr) {
+   let left = 0;
+   let right = arr.length - 1;
+   while (left < right) {
+      let temp = arr[left]
+      arr[left] = arr[right]
+      arr[right] = temp
+      left++;
+      right--
+   }
+   return arr
 }
-return arr
-}
-console.log(ReverseString(['h','e','l','l','o']))
+console.log(ReverseString(['h', 'e', 'l', 'l', 'o']))
 //output -[ 'o', 'l', 'l', 'e', 'h' ]
+
+// in these we solve the problem we use XOR(^)
+function SingleNum(arr) {
+   let ans = 0;
+   for (let i = 0; i < arr.length; i++) {
+      ans = ans ^ arr[i]
+   }
+   return ans
+}
+console.log(SingleNum([4, 1, 2, , 2, 1]))
+
+// output -4
+function findfirstuniquechar(str) {
+  let count ={};
+  for(let i=0;i<str.length;i++){
+   if (count[str[i]]) {
+      count[str[i]] +=1
+   }else{
+      count[str[i]] =1
+   }
+  }
+  for(let j=0;j<str.length;j++){
+   if (count[str[j]]===1) {
+      return j
+   }
+  }
+  return -1
+}
+console.log(findfirstuniquechar("leetcode")) 
+//output -0
