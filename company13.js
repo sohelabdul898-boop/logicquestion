@@ -157,7 +157,7 @@ function SingleNum(arr) {
    }
    return ans
 }
-console.log(SingleNum([4, 1, 2, , 2, 1]))
+console.log(SingleNum([4, 1, 2 , 2, 1]))
 
 // output -4
 function findfirstuniquechar(str) {
@@ -178,3 +178,31 @@ function findfirstuniquechar(str) {
 }
 console.log(findfirstuniquechar("leetcode")) 
 //output -0
+
+function MoveZero(arr){
+let left = 0
+for(let i =0 ;i<arr.length;i++){
+   if(arr[i] !== 0){
+      let temp = arr[left]
+      arr[left] = arr[i]
+      arr[i] = temp
+      left++
+   }
+}
+return arr
+}
+console.log(MoveZero([1,0,2,3,6,0,4,0]))
+//output - [1,2,3,6,0,0,0]
+
+function largestoddNo(str){
+for(let i = str.length-1;i>=0;i--){
+   let digit = Number(str[i])
+   if (digit%2!==0) {
+      let cut = str.slice(0,i+1)
+      return cut 
+   }
+}
+return ""
+}
+console.log(largestoddNo("52"))
+
