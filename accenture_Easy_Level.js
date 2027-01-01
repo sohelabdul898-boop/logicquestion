@@ -263,3 +263,8 @@ function fabbonaci(n) {
   return a;
 }
 console.log(fabbonaci(2))
+// 1
+function FrequencySort(nums){
+
+}
+console.log(FrequencySort([1, 1, 2, 2, 2, 3]))
