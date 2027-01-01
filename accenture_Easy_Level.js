@@ -209,7 +209,7 @@ function happyno(n) {
       return sum;
     }
   }
-  let seen = new Set;
+  let seen = new Set();
   while (n !== 1) {
     if (seen.has(n)) {
       return false;
@@ -222,28 +222,44 @@ function happyno(n) {
 console.log(happyno(19));
 // output - true
 
- function pefectno(num){
-let sum =0 ;
-for(let i =0 ;i<num;i++){
-   if(num%i===0){
-      sum = sum+i
-   }
+function pefectno(num) {
+  let sum = 0;
+  for (let i = 0; i < num; i++) {
+    if (num % i === 0) {
+      sum = sum + i;
+    }
+  }
+  if (sum === num) {
+    return true;
+  } else {
+    return false;
+  }
 }
-if (sum===num) {
-      return true
-   }
-   else{
-      return false
-   }
+console.log(pefectno(28));
+// output - true
+function majorityelement(nums) {
+  let seen = {};
+  for(let num of nums){
+    seen[num] = (seen[num]||0)+1
+  }
+  for(let num of nums){
+if(seen[num]>nums.length/2){
+  return num
 }
-console.log(pefectno(28))
-// output - true 
-function majorityelement(nums){
-
+  }
+  return null
 }
-console.log(majorityelement([3,2,3]))
+console.log(majorityelement([3, 2, 3]));
+// 3
 
-function fabbonaci(n){
-
+function fabbonaci(n) {
+  let a = 0;
+  let b = 1;
+  for (let i = 0; i < n; i++) {
+    let nxtTerm = a + b;
+    a = b;
+    b + nxtTerm;
+  }
+  return a;
 }
 console.log(fabbonaci(2))
