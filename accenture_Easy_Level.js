@@ -239,15 +239,15 @@ console.log(pefectno(28));
 // output - true
 function majorityelement(nums) {
   let seen = {};
-  for(let num of nums){
-    seen[num] = (seen[num]||0)+1
+  for (let num of nums) {
+    seen[num] = (seen[num] || 0) + 1;
   }
-  for(let num of nums){
-if(seen[num]>nums.length/2){
-  return num
-}
+  for (let num of nums) {
+    if (seen[num] > nums.length / 2) {
+      return num;
+    }
   }
-  return null
+  return null;
 }
 console.log(majorityelement([3, 2, 3]));
 // 3
@@ -262,9 +262,24 @@ function fabbonaci(n) {
   }
   return a;
 }
-console.log(fabbonaci(2))
+console.log(fabbonaci(2));
 // 1
-function FrequencySort(nums){
-
+function FrequencySort(nums) {
+  let freq = {};
+  for (let i of nums) {
+    if (freq[i]) {
+      freq[i]++;
+    } else {
+      freq[i] = 1;
+    }
+  }
+  nums.sort((a,b)=>{
+    if(freq[a]===freq[b]){
+      return b-a
+    }
+    return freq[a] - freq[b]
+  })
+  return nums
 }
-console.log(FrequencySort([1, 1, 2, 2, 2, 3]))
+console.log(FrequencySort([1, 1, 2, 2, 2, 3]));
+// output - [ 3, 1, 1, 2, 2, 2 ]
